@@ -1,0 +1,11 @@
+student_id,date,subject,topic,score,max_score
+1001,2025-09-01,Mathematics,Algebra,85,100
+1002,2025-09-01,Mathematics,Algebra,92,100
+1003,2025-09-01,Mathematics,Algebra,78,100
+1004,2025-09-01,Mathematics,Algebra,88,100
+1005,2025-09-01,Mathematics,Algebra,95,100
+1001,2025-09-02,Science,Physics,82,100
+1002,2025-09-02,Science,Physics,88,100
+1003,2025-09-02,Science,Physics,75,100
+1004,2025-09-02,Science,Physics,90,100
+1005,2025-09-02,Science,Physics,85,100
